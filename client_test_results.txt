@@ -1,0 +1,22 @@
+test_corrupted_signature (__main__.ClientValidationTests.test_corrupted_signature) ... ok
+test_domain (__main__.ClientValidationTests.test_domain) ... ok
+test_expired_response (__main__.ClientValidationTests.test_expired_response) ... ok
+test_future_signature (__main__.ClientValidationTests.test_future_signature) ... ok
+test_invalid_address (__main__.ClientValidationTests.test_invalid_address) ... ok
+test_invalid_public_key (__main__.ClientValidationTests.test_invalid_public_key) ... ok
+test_invalid_ttl (__main__.ClientValidationTests.test_invalid_ttl) ... ok
+test_key_identifier (__main__.ClientValidationTests.test_key_identifier) ... ok
+test_malformed_response (__main__.ClientValidationTests.test_malformed_response) ... ok
+test_missing_signature (__main__.ClientValidationTests.test_missing_signature) ... ok
+test_modified_address (__main__.ClientValidationTests.test_modified_address) ... ok
+test_nonce (__main__.ClientValidationTests.test_nonce) ... ok
+test_record_type (__main__.ClientValidationTests.test_record_type) ... ok
+test_replayed_response (__main__.ClientValidationTests.test_replayed_response) ... ok
+test_server_error (__main__.ClientValidationTests.test_server_error) ... ok
+test_transaction_id (__main__.ClientValidationTests.test_transaction_id) ... ok
+test_valid_response (__main__.ClientValidationTests.test_valid_response) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.111s
+
+OK

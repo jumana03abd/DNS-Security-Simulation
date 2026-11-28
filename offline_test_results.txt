@@ -1,0 +1,29 @@
+===== DNS SECURITY TESTS =====
+
+Test 1 - Valid signature: PASS
+  Expected: True
+  Actual:   True
+
+Test 2 - Modified domain name: PASS
+  Expected: False
+  Actual:   False
+
+Test 3 - Modified IP address: PASS
+  Expected: False
+  Actual:   False
+
+Test 4 - Incorrect public key: PASS
+  Expected: False
+  Actual:   False
+
+Test 5 - Corrupted signature: PASS
+  Expected: False
+  Actual:   False
+
+Test 6 - Substituted key and signature: PASS
+  Expected: False
+  Actual:   False
+
+===== TEST SUMMARY =====
+Passed: 6/6
+All offline cryptographic tests passed.

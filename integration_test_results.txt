@@ -1,0 +1,8 @@
+test_expired_signed_response (__main__.IntegrationTests.test_expired_signed_response) ... ok
+test_tampered_signed_response (__main__.IntegrationTests.test_tampered_signed_response) ... ok
+test_valid_signed_response (__main__.IntegrationTests.test_valid_signed_response) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.129s
+
+OK
