@@ -3,6 +3,30 @@ CSC 154 Group Project - DNSSEC simulation using RSA digital signatures, trust an
 
 ## Running the Server
 
+0. (Optional) Create and activate a virtual environment so the
+   requirements are installed only for this project:
+
+   ```
+   python -m venv venv
+   ```
+
+   Activate it:
+
+   - Windows (PowerShell): `venv\Scripts\Activate.ps1`
+   - Windows (Command Prompt): `venv\Scripts\activate.bat`
+   - macOS / Linux: `source venv/bin/activate`
+
+   Your prompt should now start with `(venv)`. Activate it again in every
+   new terminal you open (server and each client). Type `deactivate` to
+   leave it.
+
+   If PowerShell says running scripts is disabled, run this once and
+   then try activating again:
+
+   ```
+   Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+   ```
+
 1. Install the requirements:
 
    ```
