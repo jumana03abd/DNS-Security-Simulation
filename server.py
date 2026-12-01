@@ -201,7 +201,16 @@ def main():
 
     # Create the UDP socket
     server_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
-    server_socket.bind((args.host, args.port))
+
+    try:
+        server_socket.bind((args.host, args.port))
+    except OSError:
+        print(f"[SERVER] ERROR: Could not use UDP port {args.port}. "
+              "Another program is probably using it.")
+        print("[SERVER] Try a different port, for example: "
+              "python server.py --port 5354")
+        server_socket.close()
+        return
 
     print(f"[SERVER] Listening on UDP {args.host}:{args.port}")
     print("[SERVER] Press Ctrl+C to stop.\n")
