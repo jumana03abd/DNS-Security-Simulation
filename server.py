@@ -216,8 +216,15 @@ def main():
     print("[SERVER] Press Ctrl+C to stop.\n")
 
     try:
+        # Wait at most 1 second for a packet, then loop again.
+        # Without this, Ctrl+C does not work on Windows while waiting.
+        server_socket.settimeout(1.0)
+
         while True:
-            data, client_address = server_socket.recvfrom(BUFFER_SIZE)
+            try:
+                data, client_address = server_socket.recvfrom(BUFFER_SIZE)
+            except socket.timeout:
+                continue
 
             print(f"[SERVER] Query from {client_address[0]}:{client_address[1]}: "
                   f"{data.decode('utf-8', errors='replace')}")
