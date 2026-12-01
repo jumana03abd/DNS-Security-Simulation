@@ -227,3 +227,4 @@ __marimo__/
 *private*.pem
 *.key
 .env
+server_public_key.pem
